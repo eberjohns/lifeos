@@ -1,0 +1,13 @@
+# Dev log (append-only)
+
+Format per session:
+```
+## YYYY-MM-DD HH:MM  Week NN  <short title>
+Plan: ...
+Done: ...
+Evidence: <test names / command output / screenshot paths>
+Decisions: ...
+Next: ...
+```
+
+---

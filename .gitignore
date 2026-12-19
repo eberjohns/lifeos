@@ -1,0 +1,28 @@
+# Build output
+build/
+.dart_tool/
+.flutter-plugins*
+*.iml
+.idea/
+.vscode/
+android/.gradle/
+android/local.properties
+windows/flutter/ephemeral/
+
+# Private data and heavy assets (never commit)
+private/
+*.db
+*.sqlite
+*.lifeos
+models/
+*.onnx
+*.wav
+*.m4a
+*.mp3
+
+# Secrets
+.env
+*.key
+*.pem
+*.jks
+key.properties
